@@ -1,0 +1,15 @@
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\bin\Debug\net10.0\C-Sharp-Assignment-Repository-.exe
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\bin\Debug\net10.0\C-Sharp-Assignment-Repository-.deps.json
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\bin\Debug\net10.0\C-Sharp-Assignment-Repository-.runtimeconfig.json
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\bin\Debug\net10.0\C-Sharp-Assignment-Repository-.dll
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\bin\Debug\net10.0\C-Sharp-Assignment-Repository-.pdb
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.AssemblyInfoInputs.cache
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.AssemblyInfo.cs
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.csproj.CoreCompileInputs.cache
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.sourcelink.json
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.dll
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\refint\C-Sharp-Assignment-Repository-.dll
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.pdb
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\C-Sharp-Assignment-Repository-.genruntimeconfig.cache
+C:\Users\kojoa\Desktop\Umat\C-SHARP\EvansOu\C-Sharp-Assignment-Repository-\obj\Debug\net10.0\ref\C-Sharp-Assignment-Repository-.dll
